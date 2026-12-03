@@ -1,0 +1,30 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #202b28; background: #f7f6f0; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1040px; padding: 0 28px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 0; border-bottom: 1px solid #ccd3ca; }
+a { color: #23614c; text-underline-offset: 4px; }
+a:hover { color: #103f2e; }
+.brand { font-size: 17px; letter-spacing: .14em; font-weight: 800; text-decoration: none; }
+nav { display: flex; gap: 24px; }
+main { padding: 54px 0; min-height: 65vh; }
+h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(36px, 7vw, 68px); letter-spacing: -.035em; line-height: 1.08; margin: 18px 0; }
+h2 { font-family: Georgia, serif; font-size: 27px; font-weight: 400; }
+h3 { font-family: Georgia, serif; font-size: 27px; font-weight: 400; margin: 14px 0; }
+h3 a { color: inherit; text-decoration: none; }
+p { line-height: 1.7; }
+.intro { color: #58635b; font-size: 19px; margin-bottom: 44px; }
+.eyebrow, .tag { text-transform: uppercase; letter-spacing: .12em; font-size: 11px; font-weight: 700; color: #23614c; }
+.story { padding: 28px 0; border-top: 1px solid #ccd3ca; }
+.story p { max-width: 680px; color: #58635b; }
+.read { font-size: 14px; }
+.muted, footer { color: #58635b; font-size: 14px; }
+.body-copy { max-width: 700px; font-family: Georgia, serif; font-size: 23px; line-height: 1.85; margin: 42px 0; }
+footer { border-top: 1px solid #ccd3ca; padding: 24px 0; }
+fieldset { border: 1px solid #ccd3ca; padding: 24px; max-width: 560px; }
+legend { padding: 0 8px; }
+.choice { display: flex; gap: 14px; padding: 12px; align-items: center; }
+input { accent-color: #23614c; width: 18px; height: 18px; }
+button { background: #23614c; color: white; border: 0; border-radius: 5px; padding: 14px 24px; font: inherit; margin: 20px 0; cursor: pointer; }
+.notice { color: #23614c; }
+:focus-visible { outline: 3px solid #b57428; outline-offset: 5px; }
+@media (max-width: 540px) { header { align-items: flex-start; flex-direction: column; } main { padding-top: 30px; } }
